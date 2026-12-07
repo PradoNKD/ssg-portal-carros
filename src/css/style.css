@@ -1,0 +1,51 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: #1f2937;
+  background: #f3f5f9;
+  line-height: 1.55;
+}
+a { color: #1d4ed8; }
+
+.topo {
+  display: flex; flex-wrap: wrap; gap: 12px;
+  justify-content: space-between; align-items: center;
+  padding: 14px 24px; background: #0f172a;
+}
+.topo a { color: #e2e8f0; text-decoration: none; }
+.topo .logo { font-weight: 700; font-size: 1.1rem; }
+.topo nav { display: flex; gap: 20px; }
+.topo nav a:hover { color: #fff; text-decoration: underline; }
+
+.conteudo { max-width: 960px; margin: 0 auto; padding: 28px 16px 40px; }
+h1 { margin-top: 0; }
+h1 small { color: #6b7280; font-weight: 400; }
+.sub { color: #6b7280; }
+
+.grade {
+  list-style: none; padding: 0; margin: 24px 0 0;
+  display: grid; gap: 16px;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+}
+.cartao a {
+  display: flex; flex-direction: column; gap: 4px; height: 100%;
+  padding: 16px; background: #fff; border-radius: 10px;
+  border: 1px solid #e5e7eb; text-decoration: none; color: inherit;
+}
+.cartao a:hover { border-color: #2563eb; box-shadow: 0 4px 14px rgba(37, 99, 235, .15); }
+.cartao .marca { font-size: .8rem; text-transform: uppercase; letter-spacing: .05em; color: #6b7280; }
+.cartao strong { font-size: 1.15rem; }
+.meta { font-size: .85rem; color: #6b7280; }
+.preco { margin-top: auto; font-weight: 700; color: #166534; }
+.preco.grande { font-size: 1.6rem; margin: 0 0 8px; }
+
+.ficha { border-collapse: collapse; margin-top: 16px; background: #fff; width: 100%; max-width: 420px; }
+.ficha th, .ficha td { padding: 8px 12px; border: 1px solid #e5e7eb; text-align: left; }
+.ficha th { width: 40%; background: #f9fafb; }
+
+table { border-collapse: collapse; }
+main table:not(.ficha) th, main table:not(.ficha) td { padding: 8px 12px; border: 1px solid #d1d5db; text-align: left; }
+code { background: #e5e7eb; padding: 1px 5px; border-radius: 4px; }
+
+.rodape { padding: 20px 16px; text-align: center; font-size: .85rem; color: #6b7280; }

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title }} · Portal de Carros</title>
+  <meta name="description" content="{{ description or 'Portal de carros de exemplo gerado como site estático (SSG).' }}">
+  <link rel="stylesheet" href="{{ '/css/style.css' | url }}">
+</head>
+<body>
+  <header class="topo">
+    <a class="logo" href="{{ '/' | url }}">Portal de Carros</a>
+    <nav>
+      <a href="{{ '/' | url }}">Anúncios</a>
+      <a href="{{ '/como-funciona/' | url }}">Como funciona (SSG)</a>
+    </nav>
+  </header>
+
+  <main class="conteudo">
+    {{ content | safe }}
+  </main>
+
+  <footer class="rodape">
+    Página gerada no build em <strong>{{ build.geradoEm }}</strong>.
+    Projeto acadêmico de SSG com Eleventy. Os carros e preços são fictícios.
+  </footer>
+</body>
+</html>

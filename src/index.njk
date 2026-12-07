@@ -1,0 +1,20 @@
+---
+layout: base.njk
+title: Anúncios
+description: Lista de carros do portal, gerada como HTML estático no build.
+---
+<h1>Anúncios de carros</h1>
+<p class="sub">{{ carros | length }} anúncios, cada um com a sua própria página HTML pronta antes de qualquer acesso.</p>
+
+<ul class="grade">
+{%- for carro in carros %}
+  <li class="cartao">
+    <a href="{{ ('/carros/' + carro.slug + '/') | url }}">
+      <span class="marca">{{ carro.marca }}</span>
+      <strong>{{ carro.modelo }}</strong>
+      <span class="meta">{{ carro.ano }} · {{ carro.km | round }} km · {{ carro.combustivel }}</span>
+      <span class="preco">{{ carro.preco | moeda }}</span>
+    </a>
+  </li>
+{%- endfor %}
+</ul>

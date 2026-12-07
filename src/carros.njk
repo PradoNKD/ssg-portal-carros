@@ -1,0 +1,25 @@
+---
+layout: base.njk
+pagination:
+  data: carros
+  size: 1
+  alias: carro
+permalink: "carros/{{ carro.slug }}/"
+eleventyComputed:
+  title: "{{ carro.marca }} {{ carro.modelo }} {{ carro.ano }}"
+  description: "{{ carro.descricao }}"
+---
+{#- Este único template gera UMA página por item de carros.json (paginação do Eleventy). -#}
+<p><a href="{{ '/' | url }}">&larr; Voltar aos anúncios</a></p>
+
+<h1>{{ carro.marca }} {{ carro.modelo }} <small>{{ carro.ano }}</small></h1>
+<p class="preco grande">{{ carro.preco | moeda }}</p>
+<p>{{ carro.descricao }}</p>
+
+<table class="ficha">
+  <tr><th>Ano</th><td>{{ carro.ano }}</td></tr>
+  <tr><th>Quilometragem</th><td>{{ carro.km | round }} km</td></tr>
+  <tr><th>Combustível</th><td>{{ carro.combustivel }}</td></tr>
+  <tr><th>Câmbio</th><td>{{ carro.cambio }}</td></tr>
+  <tr><th>Cor</th><td>{{ carro.cor }}</td></tr>
+</table>
